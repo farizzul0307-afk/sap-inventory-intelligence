@@ -4,9 +4,3 @@ scikit-learn
 scipy
 matplotlib
 pytest
-numpy
-pandas
-scikit-learn
-scipy
-matplotlib
-pytest
